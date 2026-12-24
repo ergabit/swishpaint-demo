@@ -1,0 +1,27 @@
+{
+ "sfx": [
+  "swipe1",
+  "swipe2",
+  "slide1",
+  "bump1",
+  "bump2",
+  "bump3",
+  "paint1",
+  "paint2",
+  "paint3",
+  "bad1",
+  "bad2",
+  "warn1",
+  "win",
+  "lose",
+  "hint",
+  "undo1",
+  "undo2",
+  "star",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 103.76
+}
